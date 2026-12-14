@@ -1,6 +1,7 @@
 import React from 'react'
 import { Image, Text, View } from '@tarojs/components'
 import Taro from '@tarojs/taro'
+import { AtIcon } from '@htyf-mp/taro-ui'
 import iconAction from '../../assets/images/icon-list-action.png'
 import iconBasic from '../../assets/images/icon-list-basic.png'
 import iconForm from '../../assets/images/icon-list-form.png'
@@ -28,8 +29,6 @@ interface PanelBasicState {
 
 interface PanelBasicProps {}
 
-const RN_NOT_SUPOORT = ['']
-
 export default class PanelBasic extends React.Component<
   PanelBasicProps,
   PanelBasicState
@@ -41,7 +40,7 @@ export default class PanelBasic extends React.Component<
   public constructor(props: any) {
     super(props)
 
-    this.state = {
+    const state: PanelBasicState = {
       panelNames: {
         basic: {
           name: '基础',
@@ -292,15 +291,15 @@ export default class PanelBasic extends React.Component<
           }
         ]
       },
-      currentId: ''
+      currentId: 'basic'
     }
-  }
 
-  public componentDidMount(): void {
-    const { id = '' } = Taro.Current.router.params
-    this.setState({
-      currentId: id.toLowerCase() || ''
-    })
+    // 在首次渲染前读取当前页面的参数，直接打开分类页时默认显示基础组件。
+    const id = Taro.getCurrentInstance().router?.params?.id
+    if (typeof id === 'string' && Array.isArray(state.list[id.toLowerCase()])) {
+      state.currentId = id.toLowerCase()
+    }
+    this.state = state
   }
 
   private gotoComponent(id: string, parent: string): void {
@@ -337,19 +336,16 @@ export default class PanelBasic extends React.Component<
         {/* S Body */}
         <View className='panel-body'>
           <View className='component-list'>
-            {itemList.map(item => {
-              return process.env.TARO_ENV === 'rn' &&
-                !RN_NOT_SUPOORT.includes(item.id) ? (
-                <View
-                  className='component-list__item'
-                  key={item.id}
-                  onClick={this.gotoComponent.bind(this, item.id, currentId)}
-                >
-                  <Text className='component-list__item--name'>{`${item.id} ${item.name}`}</Text>
-                  <Text className='at-icon at-icon-chevron-right' />
-                </View>
-              ) : null
-            })}
+            {itemList.map(item => (
+              <View
+                className='component-list__item'
+                key={item.id}
+                onClick={() => this.gotoComponent(item.id, currentId)}
+              >
+                <Text className='component-list__item--name'>{`${item.id} ${item.name}`}</Text>
+                <AtIcon value='chevron-right' color='#9ca3af' size={18} />
+              </View>
+            ))}
           </View>
         </View>
         {/* E Body */}

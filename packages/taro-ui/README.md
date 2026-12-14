@@ -1,4 +1,4 @@
-# Taro UI
+# @htyf-mp/taro-ui
 
 [![NPM][npm-version-image]][npm-version-url] [![NPM Downloads][npm-downloads-image]][npm-downloads-url] [![david-dm][david-dm-image]][david-dm-url] [![License][license-image]][license-url]
 
@@ -32,27 +32,21 @@ Taro 是由 [凹凸实验室](https://aotu.io) 倾力打造的多端开发解决
 
 ## 安装
 
-### 2.x
-当 Taro 版本 < 3 时，使用 2.x 版本
+红糖小程序使用 Taro 4.3.3 和红糖 Taro 工具链 0.7.12。安装组件库和原生端弹层依赖。
 
 ```bash
-$ npm install taro-ui@2.3.4
-```
-
-### 3.x
-当 Taro 版本 ≥ 3 时，使用 3.x 版本
-
-```bash
-$ npm install taro-ui@latest
+pnpm add @htyf-mp/taro-ui react-native-modal@13.0.1 react-native-root-siblings@5.0.1
 ```
 
 ## 使用
 
-在代码中 `import` 需要的组件并按照文档说明使用
+支持 React Native 导出条件的构建工具会从主入口加载原生组件。也可以通过 `@htyf-mp/taro-ui/rn` 指定原生入口。请让构建工具转换组件库的 TypeScript、样式和 SVG 文件。
 
 ```js
-import { AtButton } from 'taro-ui'
+import { AtButton } from '@htyf-mp/taro-ui'
 ```
+
+参见 [红糖小程序示例](https://github.com/htyf-mp-community/taro-ui/tree/next/examples/demo-htyf)。
 
 ## 开发交流
 
@@ -74,10 +68,10 @@ Taro UI 正在积极恢复维护中，当前重点完成 Monorepo 重构、CSS �
 
 MIT
 
-[npm-version-image]: https://img.shields.io/npm/v/taro-ui.svg?style=flat-square
-[npm-version-url]: https://www.npmjs.com/package/taro-ui
-[npm-downloads-image]: https://img.shields.io/npm/dm/taro-ui?style=flat-square
-[npm-downloads-url]: https://www.npmjs.com/package/taro-ui
+[npm-version-image]: https://img.shields.io/npm/v/@htyf-mp/taro-ui.svg?style=flat-square
+[npm-version-url]: https://www.npmjs.com/package/@htyf-mp/taro-ui
+[npm-downloads-image]: https://img.shields.io/npm/dm/@htyf-mp/taro-ui?style=flat-square
+[npm-downloads-url]: https://www.npmjs.com/package/@htyf-mp/taro-ui
 [david-dm-image]: https://david-dm.org/NervJS/taro-ui.svg?style=flat-square
 [david-dm-url]: https://david-dm.org/NervJS/taro-ui
 [license-image]: https://img.shields.io/github/license/jd-opensource/taro-ui?style=flat-square

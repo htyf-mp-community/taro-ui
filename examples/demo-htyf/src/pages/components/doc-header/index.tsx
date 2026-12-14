@@ -17,7 +17,9 @@ export default class DocsHeader extends React.Component<DocsHeaderProps> {
     return (
       <View className='doc-header'>
         <Text className='doc-header__title'>{title}</Text>
-        {process.env.TARO_ENV === 'rn' && <View className='doc-header__line' />}
+        {(process.env.TARO_ENV === 'rn' || process.env.TARO_ENV === 'htyf') && (
+          <View className='doc-header__line' />
+        )}
       </View>
     )
   }

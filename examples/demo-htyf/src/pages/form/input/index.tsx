@@ -1,7 +1,7 @@
 import React from 'react'
 import { AtForm, AtInput } from '@htyf-mp/taro-ui'
-import { View } from '@tarojs/components'
-import { ImageBackground } from 'react-native'
+import { Image, View } from '@tarojs/components'
+import verificationCode from '../../../assets/images/verification_code.png'
 import { BaseEventOrig } from '@tarojs/components/types/common'
 import { InputProps } from '@tarojs/components/types/Input'
 import Taro from '@tarojs/taro'
@@ -65,24 +65,25 @@ export default class Index extends React.Component<IndexProps, IndexState> {
     return this.state.disabled ? `${this.state.second}s后重试` : '发送验证码'
   }
 
+  private timer?: ReturnType<typeof setInterval>
+
+  public componentWillUnmount(): void {
+    clearInterval(this.timer)
+  }
+
   private sendCode(): void {
-    if (this.state.disabled) return
-    this.setState({
-      disabled: true
-    })
-    // 倒计时
-    const timer = setInterval(() => {
-      if (this.state.second > 0) {
-        this.setState({
-          second: this.state.second - 1
-        })
-      } else {
-        this.setState({
-          second: 60,
-          disabled: false
-        })
-        clearInterval(timer)
+    if (this.timer !== undefined) return
+    this.setState({ disabled: true })
+    const deadline = Date.now() + 60000
+    this.timer = setInterval(() => {
+      const second = Math.ceil((deadline - Date.now()) / 1000)
+      if (second > 0) {
+        this.setState({ second })
+        return
       }
+      clearInterval(this.timer)
+      this.timer = undefined
+      this.setState({ second: 60, disabled: false })
     }, 1000)
   }
 
@@ -306,19 +307,13 @@ export default class Index extends React.Component<IndexProps, IndexState> {
                     value={this.state.value14}
                     onChange={this.handleInput.bind(this, 'value14')}
                   >
-                    {/* <Image
-                      mode='scaleToFill'
-                      src='https://jd-opensource.github.io/taro-ui/h5/static/images/verification_code.png'
-                    /> */}
-                    <ImageBackground
+                    <Image
                       style={{
                         width: Taro.pxTransform(145),
                         height: Taro.pxTransform(60)
                       }}
-                      source={{
-                        uri: 'https://jd-opensource.github.io/taro-ui/h5/static/images/verification_code.png'
-                      }}
-                      resizeMode='cover'
+                      src={verificationCode}
+                      mode='aspectFill'
                     />
                   </AtInput>
                   <AtInput

@@ -13,8 +13,10 @@ interface IndexState {
   days: number[]
   day: number
   value: number[]
-  isWeapp?: boolean
-  isAlipay?: boolean
+}
+
+function daysOfMonth(year: number, month: number): number[] {
+  return Array.from({ length: new Date(year, month, 0).getDate() }, (_, i) => i + 1)
 }
 
 export default class Index extends React.Component<{}, IndexState> {
@@ -27,7 +29,9 @@ export default class Index extends React.Component<{}, IndexState> {
     const date = new Date()
     const years: number[] = []
     const months: number[] = []
-    const days: number[] = []
+    const year = date.getFullYear()
+    const month = date.getMonth() + 1
+    const day = date.getDate()
 
     for (let i = 1990; i <= date.getFullYear(); i++) {
       years.push(i)
@@ -35,38 +39,27 @@ export default class Index extends React.Component<{}, IndexState> {
     for (let i = 1; i <= 12; i++) {
       months.push(i)
     }
-    for (let i = 1; i <= 31; i++) {
-      days.push(i)
-    }
 
     this.state = {
       years,
-      year: date.getFullYear(),
+      year,
       months,
-      month: 2,
-      days,
-      day: 2,
-      value: [9999, 5, 17]
+      month,
+      days: daysOfMonth(year, month),
+      day,
+      value: [years.length - 1, month - 1, day - 1]
     }
   }
 
-  public componentDidMount(): void {
-    // const env = Taro.getEnv()
-    // this.setState({
-    //   isWeapp: env === Taro.ENV_TYPE.WEAPP,
-    //   isAlipay: env === Taro.ENV_TYPE.ALIPAY
-    // })
-  }
-
   private handleChange = (e: CommonEvent): void => {
-    const val = e.detail.value
-
-    this.setState({
-      year: this.state.years[val[0]],
-      month: this.state.months[val[1]],
-      day: this.state.days[val[2]],
-      value: val
-    })
+    const [y, m, d] = e.detail.value
+    const year = this.state.years[y]
+    const month = this.state.months[m]
+    if (!year || !month || !Number.isInteger(d) || d < 0) return
+    // 切换到天数更少的月份时，同时修正日期和滚轮选中项。
+    const days = daysOfMonth(year, month)
+    const day = Math.min(d + 1, days.length)
+    this.setState({ year, month, days, day, value: [y, m, day - 1] })
   }
 
   public render(): JSX.Element {

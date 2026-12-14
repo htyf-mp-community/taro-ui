@@ -1,6 +1,6 @@
 {
   "name": "@htyf-mp/taro-ui",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "UI KIT for Taro",
   "main": "dist/index.js",
   "module": "dist/index.esm.js",
@@ -10,9 +10,11 @@
   "exports": {
     ".": {
       "types": "./types/index.d.ts",
+      "react-native": "./rn/index.ts",
       "require": "./dist/index.js",
       "import": "./dist/index.esm.js"
     },
+    "./rn": "./rn/index.ts",
     "./types": "./types/index.d.ts",
     "./types/*": "./types/*.d.ts",
     "./dist/components/*": {
@@ -49,7 +51,8 @@
   "homepage": "https://jd-opensource.github.io/taro-ui/#/",
   "repository": {
     "type": "git",
-    "url": "git@github.com:nervjs/taro-ui.git"
+    "url": "git+https://github.com/htyf-mp-community/taro-ui.git",
+    "directory": "packages/taro-ui"
   },
   "license": "MIT",
   "scripts": {
@@ -120,6 +123,5 @@
     "react-native-modal": {
       "optional": true
     }
-  },
-  "gitHead": "c33cc7fbb734f0dbdd6e305dda1bc8300e5adbe2"
+  }
 }
