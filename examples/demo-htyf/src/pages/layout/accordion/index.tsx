@@ -40,7 +40,7 @@ export default class CardPage extends React.Component<{}, CardPageState> {
           <View className='doc-body--panel'>
             <View className='panel__title'>基础用法</View>
             <View className='panel__content no-padding'>
-              <View className='panel__content--example-item'>
+              <View style={{ flexDirection: 'column', width: '100%' }}>
                 <AtAccordion
                   onClick={this.onClick.bind(this, 'value1')}
                   title='标题一'
@@ -54,7 +54,7 @@ export default class CardPage extends React.Component<{}, CardPageState> {
                     <AtListItem
                       title='标题文字'
                       note='描述信息'
-                      thumb='http://img12.360buyimg.com/jdphoto/s72x72_jfs/t10660/330/203667368/1672/801735d7/59c85643N31e68303.png'
+                      thumb='https://img12.360buyimg.com/jdphoto/s72x72_jfs/t10660/330/203667368/1672/801735d7/59c85643N31e68303.png'
                     />
                   </AtList>
                 </AtAccordion>
@@ -71,12 +71,12 @@ export default class CardPage extends React.Component<{}, CardPageState> {
                     <AtListItem
                       title='标题文字'
                       note='描述信息'
-                      thumb='http://img10.360buyimg.com/jdphoto/s72x72_jfs/t5872/209/5240187906/2872/8fa98cd/595c3b2aN4155b931.png'
+                      thumb='https://img10.360buyimg.com/jdphoto/s72x72_jfs/t5872/209/5240187906/2872/8fa98cd/595c3b2aN4155b931.png'
                     />
                     <AtListItem
                       title='标题文字'
                       note='描述信息'
-                      thumb='http://img12.360buyimg.com/jdphoto/s72x72_jfs/t10660/330/203667368/1672/801735d7/59c85643N31e68303.png'
+                      thumb='https://img12.360buyimg.com/jdphoto/s72x72_jfs/t10660/330/203667368/1672/801735d7/59c85643N31e68303.png'
                     />
                   </AtList>
                 </AtAccordion>
@@ -88,37 +88,9 @@ export default class CardPage extends React.Component<{}, CardPageState> {
           <View className='doc-body--panel'>
             <View className='panel__title'>配置图标</View>
             <View className='panel__content no-padding'>
-              <View className='panel__content--example-item'>
+              <View style={{ flexDirection: 'column', width: '100%' }}>
                 <AtAccordion
                   title='标题三'
-                  open={value4}
-                  icon={{ value: 'tags', color: '#77a1fd' }}
-                  onClick={this.onClick.bind(this, 'value3')}
-                >
-                  <AtList hasBorder={false}>
-                    <AtListItem
-                      title='标题文字'
-                      thumb='https://img12.360buyimg.com/jdphoto/s72x72_jfs/t6160/14/2008729947/2754/7d512a86/595c3aeeNa89ddf71.png'
-                    />
-                    <AtListItem
-                      title='标题文字'
-                      note='描述信息'
-                      thumb='http://img10.360buyimg.com/jdphoto/s72x72_jfs/t5872/209/5240187906/2872/8fa98cd/595c3b2aN4155b931.png'
-                    />
-                  </AtList>
-                </AtAccordion>
-              </View>
-            </View>
-          </View>
-
-          {/* 包含描述信息 */}
-          <View className='doc-body--panel'>
-            <View className='panel__title'>包含描述信息</View>
-            <View className='panel__content no-padding'>
-              <View className='panel__content--example-item'>
-                <AtAccordion
-                  title='标题三'
-                  note='描述信息'
                   open={value3}
                   icon={{ value: 'tags', color: '#77a1fd' }}
                   onClick={this.onClick.bind(this, 'value3')}
@@ -131,12 +103,40 @@ export default class CardPage extends React.Component<{}, CardPageState> {
                     <AtListItem
                       title='标题文字'
                       note='描述信息'
-                      thumb='http://img10.360buyimg.com/jdphoto/s72x72_jfs/t5872/209/5240187906/2872/8fa98cd/595c3b2aN4155b931.png'
+                      thumb='https://img10.360buyimg.com/jdphoto/s72x72_jfs/t5872/209/5240187906/2872/8fa98cd/595c3b2aN4155b931.png'
+                    />
+                  </AtList>
+                </AtAccordion>
+              </View>
+            </View>
+          </View>
+
+          {/* 包含描述信息 */}
+          <View className='doc-body--panel'>
+            <View className='panel__title'>包含描述信息</View>
+            <View className='panel__content no-padding'>
+              <View style={{ flexDirection: 'column', width: '100%' }}>
+                <AtAccordion
+                  title='标题三'
+                  note='描述信息'
+                  open={value4}
+                  icon={{ value: 'tags', color: '#77a1fd' }}
+                  onClick={this.onClick.bind(this, 'value4')}
+                >
+                  <AtList hasBorder={false}>
+                    <AtListItem
+                      title='标题文字'
+                      thumb='https://img12.360buyimg.com/jdphoto/s72x72_jfs/t6160/14/2008729947/2754/7d512a86/595c3aeeNa89ddf71.png'
                     />
                     <AtListItem
                       title='标题文字'
                       note='描述信息'
-                      thumb='http://img12.360buyimg.com/jdphoto/s72x72_jfs/t10660/330/203667368/1672/801735d7/59c85643N31e68303.png'
+                      thumb='https://img10.360buyimg.com/jdphoto/s72x72_jfs/t5872/209/5240187906/2872/8fa98cd/595c3b2aN4155b931.png'
+                    />
+                    <AtListItem
+                      title='标题文字'
+                      note='描述信息'
+                      thumb='https://img12.360buyimg.com/jdphoto/s72x72_jfs/t10660/330/203667368/1672/801735d7/59c85643N31e68303.png'
                     />
                   </AtList>
                 </AtAccordion>

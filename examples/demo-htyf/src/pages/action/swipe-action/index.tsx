@@ -157,7 +157,7 @@ export default class SwipeActionPage extends React.Component<
                   onClick={this.handleClick}
                   options={OPTIONS}
                 >
-                  <View className='normal'>AtSwipeAction 一般使用场景</View>
+                  <View className='swipe-row'>AtSwipeAction 一般使用场景</View>
                 </AtSwipeAction>
               </View>
             </View>
@@ -173,7 +173,7 @@ export default class SwipeActionPage extends React.Component<
                   disabled
                   options={OPTIONS}
                 >
-                  <View className='normal'>禁止滑动展示</View>
+                  <View className='swipe-row'>禁止滑动展示</View>
                 </AtSwipeAction>
               </View>
             </View>
@@ -197,7 +197,7 @@ export default class SwipeActionPage extends React.Component<
                   onClosed={this.handleStatusClosed}
                   onOpened={this.handleStatusOpened}
                 >
-                  <View className='normal'>使用变量控制开关</View>
+                  <View className='swipe-row'>使用变量控制开关</View>
                 </AtSwipeAction>
               </View>
             </View>
@@ -214,7 +214,7 @@ export default class SwipeActionPage extends React.Component<
                   areaWidth={100}
                   options={OPTIONS}
                 >
-                  <View className='normal'>点击按钮自动关闭</View>
+                  <View className='swipe-row'>点击按钮自动关闭</View>
                 </AtSwipeAction>
               </View>
             </View>
@@ -230,7 +230,7 @@ export default class SwipeActionPage extends React.Component<
                   onClick={this.handleClick}
                   options={OPTIONS}
                 >
-                  <View className='normal'>点击事件触发</View>
+                  <View className='swipe-row'>点击事件触发</View>
                 </AtSwipeAction>
               </View>
             </View>
@@ -248,7 +248,7 @@ export default class SwipeActionPage extends React.Component<
                   onOpened={this.handleOpened}
                   onClosed={this.handleClosed}
                 >
-                  <View className='normal'>开启和关闭时触发事件</View>
+                  <View className='swipe-row'>开启和关闭时触发事件</View>
                 </AtSwipeAction>
               </View>
             </View>
@@ -257,7 +257,7 @@ export default class SwipeActionPage extends React.Component<
           <View className='doc-body--panel'>
             <View className='panel__title'>与List组件使用</View>
             <View className='panel__content no-padding'>
-              <View className='panel__content--example-item'>
+              <View style={{ flexDirection: 'column', width: '100%' }}>
                 <AtList>
                   <AtSwipeAction
                     maxDistance={100}
@@ -295,7 +295,7 @@ export default class SwipeActionPage extends React.Component<
           <View className='doc-body--panel'>
             <View className='panel__title'>控制只显示单个</View>
             <View className='panel__content no-padding'>
-              <View className='panel__content--example-item'>
+              <View style={{ flexDirection: 'column', width: '100%' }}>
                 <AtList>
                   {list.map((item, index) => (
                     <AtSwipeAction

@@ -10,6 +10,8 @@
 
 使用 Node.js 22.13 或更高版本。在红糖宿主仓库 `apps` 根目录运行 `pnpm build:taro-ui:mp all`，命令会编译本地 `packages/taro-ui/rn` 源码，校验后将两个平台的包保存到本示例的 `build/htyf/ios/` 和 `build/htyf/android/`。
 
+当前示例版本为 1.0.6。Accordion、Calendar、Indexes 和 SwipeAction 通过 `rn/components/*/index.htyf.tsx` 提供红糖端实现。宿主仓库根命令同时包含本地 Taro 运行时修复。单独安装本示例使用 npm 已发布的工具链，同版本的本地源码改动不会自动同步。
+
 宿主根目录的依赖安装只覆盖组件库。若要在示例目录内使用 Taro 命令或调试菜单，需另行安装示例的 CLI。已安装宿主依赖时，在 `apps` 根目录执行以下命令。
 
 ```sh
@@ -17,7 +19,7 @@ pnpm --dir htyf-taro-ui --filter _taro_temp_ --fail-if-no-match install --frozen
 pnpm --dir htyf-taro-ui/examples/demo-htyf build:htyf:mp --platform ios
 ```
 
-示例目录直接打包只更新 `dist_htyf/`。该目录每次只保存一个平台，切换前请备份。检查文件列表可用 `unzip -l dist_htyf/dist.dgz`，保留 `dist.dgz` 文件名供宿主下载。
+示例目录直接打包只更新 `dist_htyf/`。该目录每次只保存一个平台，切换前请备份。检查文件列表可用 `unzip -l dist_htyf/dist.dgz`。独立安装的 npm 0.7.13 仅生成单平台下载地址。发布到 demo 仓库时请使用宿主根目录的双端构建结果。
 
 单独克隆 Taro UI 时，在 Taro UI 仓库根目录执行以下命令。
 
@@ -141,7 +143,9 @@ npm run build:htyf
 
 交互模式会提示输入版本号。非交互命令 `pnpm build:htyf:mp --platform ios` 沿用现有版本号。两种模式都会在 `dist_htyf` 中生成配置、资源包和二维码。两端文件同名，切换平台前请分别保存。
 
-构建完成后，将 `app.json` 和 `dist.dgz` 上传到配置的资源目录，再通过红糖云服 App 扫码验证。
+本地预览可在宿主根目录执行 `pnpm preview:taro-ui:mp`，按输出的 adb 命令在 Android 设备打开构建结果。
+
+示例已启用 `platformZip`。将两个平台的 `dist.dgz` 分别保存到 demo 仓库的 `v2/plugin_taro_ui/latest/dist.ios.dgz` 和 `dist.android.dgz`，确认两端的 `app.json` 和 `manifest.json` 内容一致后各保留一份。更新源版本并用 `node index.js` 生成索引和二维码。二维码需要远端资源生效后才能访问新包。
 
 ## 红糖云服专用 API
 
