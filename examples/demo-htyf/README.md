@@ -1,4 +1,4 @@
-# 红糖云服小程序 Taro 模板
+# Taro UI 红糖小程序示例
 
 基于 [Taro 4](https://docs.taro.zone/) 的多端项目模板。一套 React + TypeScript 代码可编译到红糖云服（HTYF）、微信等小程序及 H5。
 
@@ -8,7 +8,18 @@
 
 ## 快速开始
 
-使用 Node.js 22.13 或更高版本。该示例通过 pnpm 工作区引用本地 Taro UI。在红糖宿主仓库根目录可直接使用 `pnpm build:taro-ui:mp all`。单独克隆本仓库时，在仓库根目录执行以下命令。
+使用 Node.js 22.13 或更高版本。在红糖宿主仓库 `apps` 根目录运行 `pnpm build:taro-ui:mp all`，命令会编译本地 `packages/taro-ui/rn` 源码，校验后将两个平台的包保存到本示例的 `build/htyf/ios/` 和 `build/htyf/android/`。
+
+宿主根目录的依赖安装只覆盖组件库。若要在示例目录内使用 Taro 命令或调试菜单，需另行安装示例的 CLI。已安装宿主依赖时，在 `apps` 根目录执行以下命令。
+
+```sh
+pnpm --dir htyf-taro-ui --filter _taro_temp_ --fail-if-no-match install --frozen-lockfile --ignore-scripts
+pnpm --dir htyf-taro-ui/examples/demo-htyf build:htyf:mp --platform ios
+```
+
+示例目录直接打包只更新 `dist_htyf/`。该目录每次只保存一个平台，切换前请备份。检查文件列表可用 `unzip -l dist_htyf/dist.dgz`，保留 `dist.dgz` 文件名供宿主下载。
+
+单独克隆 Taro UI 时，在 Taro UI 仓库根目录执行以下命令。
 
 ```bash
 # 安装依赖
