@@ -3,7 +3,7 @@
 基于 [Taro 4](https://docs.taro.zone/) 的多端项目模板。一套 React + TypeScript 代码可编译到红糖云服（HTYF）、微信等小程序及 H5。
 
 - 红糖云服官网：[https://mp.dagouzhi.com/](https://mp.dagouzhi.com/)
-- 红糖云服端使用 React Native 0.88.2、Re.Pack 5.5.0、Taro 4.3.3 和红糖工具链 0.7.12
+- 红糖云服端使用 React Native 0.88.2、Re.Pack 5.5.0、Taro 4.3.3 和红糖工具链 0.7.13
 - 其他小程序及 H5 使用 Taro 和 Webpack
 
 ## 快速开始

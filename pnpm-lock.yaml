@@ -366,29 +366,29 @@ importers:
         specifier: 58.0.16
         version: 58.0.16(@expo/log-box@58.0.16)(expo@58.1.2)(react-dom@18.3.1(react@19.3.1))(react-native@0.88.2(@babel/core@7.29.7)(@react-native-community/cli@20.2.0(typescript@5.7.3))(@react-native/metro-config@0.88.2(@babel/core@7.29.7))(@types/react@19.3.0)(react@19.3.1))(react@19.3.1)
       '@htyf-mp/taro-components-rn':
-        specifier: 0.7.12
-        version: 0.7.12(04d88fe72e4666b1477d595ac7c17c71)
+        specifier: 0.7.13
+        version: 0.7.13(04d88fe72e4666b1477d595ac7c17c71)
       '@htyf-mp/taro-plugin-platform':
-        specifier: 0.7.12
-        version: 0.7.12(d13e9236143be4a8409d8f96c2fc73a0)
+        specifier: 0.7.13
+        version: 0.7.13(d13e9236143be4a8409d8f96c2fc73a0)
       '@htyf-mp/taro-rn':
-        specifier: 0.7.12
-        version: 0.7.12(f54cdf73c1a8ddae88b759ce8ee0948c)
+        specifier: 0.7.13
+        version: 0.7.13(f54cdf73c1a8ddae88b759ce8ee0948c)
       '@htyf-mp/taro-rn-runner':
-        specifier: 0.7.12
-        version: 0.7.12(e3a47c4c23720923db7b8214c76afea9)
+        specifier: 0.7.13
+        version: 0.7.13(076d88c990ffe09c1cc9af37f7ec31d1)
       '@htyf-mp/taro-rn-style-transformer':
-        specifier: 0.7.12
-        version: 0.7.12(@babel/core@7.29.7)(@babel/preset-env@7.29.2(@babel/core@7.29.7))(@swc/helpers@0.5.23)(encoding@0.1.13)(postcss@8.5.6)(typescript@5.7.3)
+        specifier: 0.7.13
+        version: 0.7.13(@babel/core@7.29.7)(@babel/preset-env@7.29.2(@babel/core@7.29.7))(@swc/helpers@0.5.23)(encoding@0.1.13)(postcss@8.5.6)(typescript@5.7.3)
       '@htyf-mp/taro-rn-supporter':
-        specifier: 0.7.12
-        version: 0.7.12(22ab68e11f953f2b9ebe17e59081454d)
+        specifier: 0.7.13
+        version: 0.7.13(22ab68e11f953f2b9ebe17e59081454d)
       '@htyf-mp/taro-router-rn':
-        specifier: 0.7.12
-        version: 0.7.12(8dcff8eeb25be2968db1beca0211cf68)
+        specifier: 0.7.13
+        version: 0.7.13(8dcff8eeb25be2968db1beca0211cf68)
       '@htyf-mp/taro-runtime-rn':
-        specifier: 0.7.12
-        version: 0.7.12(411f9aff02fce93e0c3e1fa4bcc13db8)
+        specifier: 0.7.13
+        version: 0.7.13(411f9aff02fce93e0c3e1fa4bcc13db8)
       '@htyf-mp/taro-ui':
         specifier: workspace:^
         version: link:../../packages/taro-ui
@@ -595,11 +595,11 @@ importers:
         specifier: 0.7.19
         version: 0.7.19(e506b38779d54495ba8c9cf64e1a0ceb)
       '@htyf-mp/stylelint-config-taro-rn':
-        specifier: 0.7.12
-        version: 0.7.12(@htyf-mp/stylelint-taro-rn@0.7.12(stylelint@16.10.0(typescript@5.7.3)))(stylelint@16.10.0(typescript@5.7.3))
+        specifier: 0.7.13
+        version: 0.7.13(@htyf-mp/stylelint-taro-rn@0.7.13(stylelint@16.10.0(typescript@5.7.3)))(stylelint@16.10.0(typescript@5.7.3))
       '@htyf-mp/stylelint-taro-rn':
-        specifier: 0.7.12
-        version: 0.7.12(stylelint@16.10.0(typescript@5.7.3))
+        specifier: 0.7.13
+        version: 0.7.13(stylelint@16.10.0(typescript@5.7.3))
       '@pmmmwh/react-refresh-webpack-plugin':
         specifier: 0.5.5
         version: 0.5.5(@types/webpack@4.41.40)(react-refresh@0.14.0)(sockjs-client@1.6.1)(type-fest@2.19.0)(webpack@5.105.4)
@@ -3428,21 +3428,21 @@ packages:
       react-native-reanimated: 4.8.1
       react-native-worklets: 0.14.1
 
-  '@htyf-mp/stylelint-config-taro-rn@0.7.12':
-    resolution: {integrity: sha512-nInlQaeeHLO2+f7n8pbadOD2jOYryQNS63bfZq+97G+E3NOfxj4uDxIwQHWG3+w57492MLMgubMi4RF82IHg5w==}
+  '@htyf-mp/stylelint-config-taro-rn@0.7.13':
+    resolution: {integrity: sha512-g9VWEgZrDYcj1edkgY+CHYYFbNm2oh1vvuU2CQoHQQibYfG+bgnVQYu44G1v1hB/aB0e/W3/RGls7mSiGJ7Vlg==}
     engines: {node: '>= 18'}
     peerDependencies:
-      '@htyf-mp/stylelint-taro-rn': 0.7.12
+      '@htyf-mp/stylelint-taro-rn': 0.7.13
       stylelint: ^16
 
-  '@htyf-mp/stylelint-taro-rn@0.7.12':
-    resolution: {integrity: sha512-cXv4FQ1aC/i2YIkLFNCKQBzKDNfVme+EZlFSAjMQA0SlSAqdlcsJKOvGnjRVVaswlgw+WGc8a0zlGJkhLdnV8A==}
+  '@htyf-mp/stylelint-taro-rn@0.7.13':
+    resolution: {integrity: sha512-A0YG4g25R8etjuegIIZCWF7dkCSLStL9nqaoGzODO81FPN+tZutr2zXaSH4VHSSNZvVfQdvc7tJLexeYcpY4oQ==}
     engines: {node: '>= 18'}
     peerDependencies:
       stylelint: ^16
 
-  '@htyf-mp/taro-components-rn@0.7.12':
-    resolution: {integrity: sha512-j78JSPcTtA2cVhKemBUcnJOj1DCAFwmLcMPAimoZo8NNnBUBvFaTceWjgzNLTRMTKsqKxzWpBzUPvtjDM/49TQ==}
+  '@htyf-mp/taro-components-rn@0.7.13':
+    resolution: {integrity: sha512-xV/PaFmk3VAFwVgbvyT7qQSc+95Y4VVb+yZEJMz6AtZyjsxRTsE1Z7Kt9XUQ0r/d9BSiFA4bYxc4OEfSrtZwjQ==}
     engines: {node: '>= 18'}
     peerDependencies:
       '@react-native-community/slider': 5.2.2
@@ -3456,16 +3456,16 @@ packages:
       react-native-svg: 15.16.2
       react-native-webview: 14.0.1
 
-  '@htyf-mp/taro-css-to-react-native@0.7.12':
-    resolution: {integrity: sha512-BOSb0rFrCpWmKmzu1cRg/yQ3tFKLnnQIGfGDfHj6KDhpIqWYH0teCZ0ezuLjiRkhGeGykggdhH7+WYTqptT9qQ==}
+  '@htyf-mp/taro-css-to-react-native@0.7.13':
+    resolution: {integrity: sha512-t4Kp90rgtGXuzSz7BJ0Xp2ugUagjS+hNe0ObBR85g+whzRTE6Diyxq8oWbfXt0i81RMLbmqe+HCtTfLTBMkRuA==}
     engines: {node: '>= 18'}
 
-  '@htyf-mp/taro-plugin-platform@0.7.12':
-    resolution: {integrity: sha512-7NTYhq0bPJuVtXcDNi/mUwauBvHbB//XIMUejN8WRixVApY97FKfIYqAXHpFd2eOQNEmHSwtgEHeVsWfyDIq/g==}
+  '@htyf-mp/taro-plugin-platform@0.7.13':
+    resolution: {integrity: sha512-nb8RkgPnqH8h+BnKMMD5vmpUL+PnCmk2s/WQ4MAAnJZjMjZTgmyZTP3zfM4MpDUMesPxt7K06g4yDMFqnIucww==}
     engines: {node: '>=22.13.0'}
 
-  '@htyf-mp/taro-rn-runner@0.7.12':
-    resolution: {integrity: sha512-BysFbkb/xRv1RuWdZIKKmy+5UhjjF84EaVon4SzM5wzChz8pd80tbetitaezcPD67Go4tc8JWcSHOmqK8Lg5dA==}
+  '@htyf-mp/taro-rn-runner@0.7.13':
+    resolution: {integrity: sha512-VjvKkXLsUnMdRd6PIjG31Bi/wxZgXBop14S7UbGawTw4GIXwUxKFpl4ghGs86XU4P+vx+svl6OAyMKMecU4NXA==}
     engines: {node: '>= 18'}
     peerDependencies:
       babel-preset-taro: 4.3.3
@@ -3473,25 +3473,25 @@ packages:
       react: 19.3.1
       react-native: 0.88.2
 
-  '@htyf-mp/taro-rn-style-transformer@0.7.12':
-    resolution: {integrity: sha512-Xuk2tSwYLBiZSzJ2RzVCY+oziIt4EK1ydZwkEgfi2adP0BZ4szbFkMQkSVTxjcd4rGrgcRoKH3PmUgSqx6r+VQ==}
+  '@htyf-mp/taro-rn-style-transformer@0.7.13':
+    resolution: {integrity: sha512-x8tDcPf1JVLgvilwiRX0UIGiY/2LtvikvYowBvkwHrkG2ScObv9FTRZFoAsvBPYPEH3tZlFCAVqkIwgBDMP3Xw==}
     engines: {node: '>= 18'}
     peerDependencies:
       postcss: '>= 8'
 
-  '@htyf-mp/taro-rn-supporter@0.7.12':
-    resolution: {integrity: sha512-yCQFL1q2+PKsDrIVnYdSGS0JpBFi7HPeEvrgAsjKy1SExeeDiu5IKRnd8MZWGaPdxyrs1j5i1FEltqrRHuO0ww==}
+  '@htyf-mp/taro-rn-supporter@0.7.13':
+    resolution: {integrity: sha512-9QaT32xYEjKa9GZt7VxcsY3qifjDr4P5RmY62Q/A4xfyDDHUrOudnuDzlUjcG4AHFrPVo7VbVDjR3otKF7Tidg==}
     engines: {node: '>= 18'}
     peerDependencies:
       react: 19.3.1
       react-native: 0.88.2
 
-  '@htyf-mp/taro-rn-transformer@0.7.12':
-    resolution: {integrity: sha512-caBQq1qOHxPmtScnOdT1inLlRyoWwJ3qqTX9DsU3Ifs8rIbuufpHGAZxBx+hiDrCd6LmM5rq1q4acXajEUsaTw==}
+  '@htyf-mp/taro-rn-transformer@0.7.13':
+    resolution: {integrity: sha512-pXip5AJwUnZbeFXyB0/YUi8byTUKNVWyHH8Zlkepo+ARJcLxozd4C+P+DBIgnE2A6QELg57Py2W9cI2Jc32baw==}
     engines: {node: '>= 18'}
 
-  '@htyf-mp/taro-rn@0.7.12':
-    resolution: {integrity: sha512-LnFhztlVuLUMJiIMRDthD06CWZ0kZGfl1/xZWxk9jxkuGNsMXhd4fuARGrXTnSaJjAflZMedujnv5kHKmbVysg==}
+  '@htyf-mp/taro-rn@0.7.13':
+    resolution: {integrity: sha512-J1tI4rC+ALmv3YAGD3d2f60jrgO+w5T1gHJAqeQh6hQNJ3ksZDP7veotsCkDvodgdeuLRwLQwLGPoFOqqpb4Mw==}
     engines: {node: '>= 18'}
     peerDependencies:
       '@react-native-async-storage/async-storage': 3.1.1
@@ -3518,8 +3518,8 @@ packages:
       react-native-root-siblings: 5.0.1
       react-native-safe-area-context: 5.11.1
 
-  '@htyf-mp/taro-router-rn@0.7.12':
-    resolution: {integrity: sha512-odZ6Xw5HiHXqrktM5r0hsf47IcjmSbTeefuY85WQn25+ZuBA37tO1TDeqBBm/6ac4db9GLhaJl4b4K4ssdoDFA==}
+  '@htyf-mp/taro-router-rn@0.7.13':
+    resolution: {integrity: sha512-aqcVUfPSzWixZO//B63lj3dTx/fc2HsmufsnlIZL7Axi9N6FVSJRf1MKOT7wiBRSXIROMDpEajPEmUben+1FWQ==}
     engines: {node: '>= 18'}
     peerDependencies:
       react: 19.3.1
@@ -3528,8 +3528,8 @@ packages:
       react-native-safe-area-context: 5.11.1
       react-native-screens: 4.31.0
 
-  '@htyf-mp/taro-runtime-rn@0.7.12':
-    resolution: {integrity: sha512-UTTuQLao01F8YlU1nCVYhzKWX5+U/YxcfKYz0riQ7sJVZ4ofxnye5HNhr1HlaMVGlWJweTU4meD3LVerqEPLHA==}
+  '@htyf-mp/taro-runtime-rn@0.7.13':
+    resolution: {integrity: sha512-+v9Oxt2AbZkfBUpfMskrS/D8D6dt3xM5ktRiVSk5w05oj/Q1lxOWarYFIF2sJzoS1NgTw7gycWSK339HDd7sZw==}
     engines: {node: '>= 18'}
     peerDependencies:
       react: 19.3.1
@@ -23618,20 +23618,20 @@ snapshots:
       - webpack-bundle-analyzer
       - webpack-dev-server
 
-  '@htyf-mp/stylelint-config-taro-rn@0.7.12(@htyf-mp/stylelint-taro-rn@0.7.12(stylelint@16.10.0(typescript@5.7.3)))(stylelint@16.10.0(typescript@5.7.3))':
+  '@htyf-mp/stylelint-config-taro-rn@0.7.13(@htyf-mp/stylelint-taro-rn@0.7.13(stylelint@16.10.0(typescript@5.7.3)))(stylelint@16.10.0(typescript@5.7.3))':
     dependencies:
-      '@htyf-mp/stylelint-taro-rn': 0.7.12(stylelint@16.10.0(typescript@5.7.3))
+      '@htyf-mp/stylelint-taro-rn': 0.7.13(stylelint@16.10.0(typescript@5.7.3))
       stylelint: 16.10.0(typescript@5.7.3)
 
-  '@htyf-mp/stylelint-taro-rn@0.7.12(stylelint@16.10.0(typescript@5.7.3))':
+  '@htyf-mp/stylelint-taro-rn@0.7.13(stylelint@16.10.0(typescript@5.7.3))':
     dependencies:
       react-native-known-styling-properties: 1.3.0
       stylelint: 16.10.0(typescript@5.7.3)
 
-  '@htyf-mp/taro-components-rn@0.7.12(04d88fe72e4666b1477d595ac7c17c71)':
+  '@htyf-mp/taro-components-rn@0.7.13(04d88fe72e4666b1477d595ac7c17c71)':
     dependencies:
       '@ant-design/react-native': 5.4.3(a4fe718fb190c8555dce9b59cbc70df1)
-      '@htyf-mp/taro-router-rn': 0.7.12(8dcff8eeb25be2968db1beca0211cf68)
+      '@htyf-mp/taro-router-rn': 0.7.13(8dcff8eeb25be2968db1beca0211cf68)
       '@react-native-community/slider': 5.2.2
       '@react-native-picker/picker': 2.13.4(react-native@0.88.2(@babel/core@7.29.7)(@react-native-community/cli@20.2.0(typescript@5.7.3))(@react-native/metro-config@0.88.2(@babel/core@7.29.7))(@types/react@19.3.0)(react@19.3.1))(react@19.3.1)
       '@tarojs/components': 4.3.3(@tarojs/helper@4.3.3(@swc/helpers@0.5.23))(@types/react@19.3.0)(html-webpack-plugin@5.6.7(@rspack/core@1.7.12(@swc/helpers@0.5.23))(webpack@5.105.4))(postcss@8.5.6)(rollup@3.30.0)(vue@3.5.33(typescript@5.7.3))(webpack-chain@6.5.1)(webpack@5.105.4)
@@ -23666,7 +23666,7 @@ snapshots:
       - webpack-chain
       - webpack-dev-server
 
-  '@htyf-mp/taro-css-to-react-native@0.7.12':
+  '@htyf-mp/taro-css-to-react-native@0.7.13':
     dependencies:
       camelize: 1.0.1
       css: 3.0.0
@@ -23674,7 +23674,7 @@ snapshots:
       css-mediaquery: 0.1.2
       postcss-value-parser: 4.2.0
 
-  '@htyf-mp/taro-plugin-platform@0.7.12(d13e9236143be4a8409d8f96c2fc73a0)':
+  '@htyf-mp/taro-plugin-platform@0.7.13(d13e9236143be4a8409d8f96c2fc73a0)':
     dependencies:
       '@htyf-mp/cli': 0.7.19(e506b38779d54495ba8c9cf64e1a0ceb)
       '@inquirer/prompts': 7.8.0(@types/node@18.19.130)
@@ -23719,12 +23719,12 @@ snapshots:
       - webpack-bundle-analyzer
       - webpack-dev-server
 
-  '@htyf-mp/taro-rn-runner@0.7.12(e3a47c4c23720923db7b8214c76afea9)':
+  '@htyf-mp/taro-rn-runner@0.7.13(076d88c990ffe09c1cc9af37f7ec31d1)':
     dependencies:
-      '@htyf-mp/stylelint-config-taro-rn': 0.7.12(@htyf-mp/stylelint-taro-rn@0.7.12(stylelint@16.10.0(typescript@5.7.3)))(stylelint@16.10.0(typescript@5.7.3))
-      '@htyf-mp/taro-rn-style-transformer': 0.7.12(@babel/core@7.29.7)(@babel/preset-env@7.29.2(@babel/core@7.29.7))(@swc/helpers@0.5.23)(encoding@0.1.13)(postcss@8.5.6)(typescript@5.7.3)
-      '@htyf-mp/taro-rn-supporter': 0.7.12(22ab68e11f953f2b9ebe17e59081454d)
-      '@htyf-mp/taro-rn-transformer': 0.7.12(@swc/helpers@0.5.23)
+      '@htyf-mp/stylelint-config-taro-rn': 0.7.13(@htyf-mp/stylelint-taro-rn@0.7.13(stylelint@16.10.0(typescript@5.7.3)))(stylelint@16.10.0(typescript@5.7.3))
+      '@htyf-mp/taro-rn-style-transformer': 0.7.13(@babel/core@7.29.7)(@babel/preset-env@7.29.2(@babel/core@7.29.7))(@swc/helpers@0.5.23)(encoding@0.1.13)(postcss@8.5.6)(typescript@5.7.3)
+      '@htyf-mp/taro-rn-supporter': 0.7.13(22ab68e11f953f2b9ebe17e59081454d)
+      '@htyf-mp/taro-rn-transformer': 0.7.13(@swc/helpers@0.5.23)
       '@rollup/plugin-babel': 6.1.0(@babel/core@7.29.7)(@types/babel__core@7.20.5)(rollup@3.30.0)
       '@rollup/plugin-commonjs': 25.0.8(rollup@3.30.0)
       '@rollup/plugin-json': 6.1.0(rollup@3.30.0)
@@ -23763,11 +23763,11 @@ snapshots:
       - webpack-chain
       - webpack-dev-server
 
-  '@htyf-mp/taro-rn-style-transformer@0.7.12(@babel/core@7.29.7)(@babel/preset-env@7.29.2(@babel/core@7.29.7))(@swc/helpers@0.5.23)(encoding@0.1.13)(postcss@8.5.6)(typescript@5.7.3)':
+  '@htyf-mp/taro-rn-style-transformer@0.7.13(@babel/core@7.29.7)(@babel/preset-env@7.29.2(@babel/core@7.29.7))(@swc/helpers@0.5.23)(encoding@0.1.13)(postcss@8.5.6)(typescript@5.7.3)':
     dependencies:
-      '@htyf-mp/stylelint-config-taro-rn': 0.7.12(@htyf-mp/stylelint-taro-rn@0.7.12(stylelint@16.10.0(typescript@5.7.3)))(stylelint@16.10.0(typescript@5.7.3))
-      '@htyf-mp/stylelint-taro-rn': 0.7.12(stylelint@16.10.0(typescript@5.7.3))
-      '@htyf-mp/taro-css-to-react-native': 0.7.12
+      '@htyf-mp/stylelint-config-taro-rn': 0.7.13(@htyf-mp/stylelint-taro-rn@0.7.13(stylelint@16.10.0(typescript@5.7.3)))(stylelint@16.10.0(typescript@5.7.3))
+      '@htyf-mp/stylelint-taro-rn': 0.7.13(stylelint@16.10.0(typescript@5.7.3))
+      '@htyf-mp/taro-css-to-react-native': 0.7.13
       '@react-native/metro-babel-transformer': 0.73.15(@babel/core@7.29.7)(@babel/preset-env@7.29.2(@babel/core@7.29.7))
       '@tarojs/helper': 4.3.3(@swc/helpers@0.5.23)
       fbjs: 3.0.5(encoding@0.1.13)
@@ -23790,10 +23790,10 @@ snapshots:
       - supports-color
       - typescript
 
-  '@htyf-mp/taro-rn-supporter@0.7.12(22ab68e11f953f2b9ebe17e59081454d)':
+  '@htyf-mp/taro-rn-supporter@0.7.13(22ab68e11f953f2b9ebe17e59081454d)':
     dependencies:
-      '@htyf-mp/taro-rn-style-transformer': 0.7.12(@babel/core@7.29.7)(@babel/preset-env@7.29.2(@babel/core@7.29.7))(@swc/helpers@0.5.23)(encoding@0.1.13)(postcss@8.5.6)(typescript@5.7.3)
-      '@htyf-mp/taro-rn-transformer': 0.7.12(@swc/helpers@0.5.23)
+      '@htyf-mp/taro-rn-style-transformer': 0.7.13(@babel/core@7.29.7)(@babel/preset-env@7.29.2(@babel/core@7.29.7))(@swc/helpers@0.5.23)(encoding@0.1.13)(postcss@8.5.6)(typescript@5.7.3)
+      '@htyf-mp/taro-rn-transformer': 0.7.13(@swc/helpers@0.5.23)
       '@react-native-community/cli-config': 12.3.7(encoding@0.1.13)
       '@react-native-community/cli-tools': 12.3.7(encoding@0.1.13)
       '@react-native/metro-babel-transformer': 0.73.15(@babel/core@7.29.7)(@babel/preset-env@7.29.2(@babel/core@7.29.7))
@@ -23834,7 +23834,7 @@ snapshots:
       - webpack-chain
       - webpack-dev-server
 
-  '@htyf-mp/taro-rn-transformer@0.7.12(@swc/helpers@0.5.23)':
+  '@htyf-mp/taro-rn-transformer@0.7.13(@swc/helpers@0.5.23)':
     dependencies:
       '@babel/core': 7.29.7
       '@babel/parser': 7.29.2
@@ -23849,9 +23849,9 @@ snapshots:
       - '@swc/helpers'
       - supports-color
 
-  '@htyf-mp/taro-rn@0.7.12(f54cdf73c1a8ddae88b759ce8ee0948c)':
+  '@htyf-mp/taro-rn@0.7.13(f54cdf73c1a8ddae88b759ce8ee0948c)':
     dependencies:
-      '@htyf-mp/taro-runtime-rn': 0.7.12(411f9aff02fce93e0c3e1fa4bcc13db8)
+      '@htyf-mp/taro-runtime-rn': 0.7.13(411f9aff02fce93e0c3e1fa4bcc13db8)
       '@react-native-async-storage/async-storage': 3.1.1(react-native@0.88.2(@babel/core@7.29.7)(@react-native-community/cli@20.2.0(typescript@5.7.3))(@react-native/metro-config@0.88.2(@babel/core@7.29.7))(@types/react@19.3.0)(react@19.3.1))(react@19.3.1)
       '@react-native-camera-roll/camera-roll': 7.10.2(react-native@0.88.2(@babel/core@7.29.7)(@react-native-community/cli@20.2.0(typescript@5.7.3))(@react-native/metro-config@0.88.2(@babel/core@7.29.7))(@types/react@19.3.0)(react@19.3.1))
       '@react-native-clipboard/clipboard': 1.17.2(react-native@0.88.2(@babel/core@7.29.7)(@react-native-community/cli@20.2.0(typescript@5.7.3))(@react-native/metro-config@0.88.2(@babel/core@7.29.7))(@types/react@19.3.0)(react@19.3.1))(react@19.3.1)
@@ -23905,7 +23905,7 @@ snapshots:
       - webpack-chain
       - webpack-dev-server
 
-  '@htyf-mp/taro-router-rn@0.7.12(8dcff8eeb25be2968db1beca0211cf68)':
+  '@htyf-mp/taro-router-rn@0.7.13(8dcff8eeb25be2968db1beca0211cf68)':
     dependencies:
       '@react-navigation/bottom-tabs': 7.21.0(620aa7f590f4e59648d72c7fcb58ac01)
       '@react-navigation/native': 7.5.1(react-native@0.88.2(@babel/core@7.29.7)(@react-native-community/cli@20.2.0(typescript@5.7.3))(@react-native/metro-config@0.88.2(@babel/core@7.29.7))(@types/react@19.3.0)(react@19.3.1))(react@19.3.1)
@@ -23922,10 +23922,10 @@ snapshots:
     transitivePeerDependencies:
       - '@react-native-masked-view/masked-view'
 
-  '@htyf-mp/taro-runtime-rn@0.7.12(411f9aff02fce93e0c3e1fa4bcc13db8)':
+  '@htyf-mp/taro-runtime-rn@0.7.13(411f9aff02fce93e0c3e1fa4bcc13db8)':
     dependencies:
-      '@htyf-mp/taro-components-rn': 0.7.12(04d88fe72e4666b1477d595ac7c17c71)
-      '@htyf-mp/taro-router-rn': 0.7.12(8dcff8eeb25be2968db1beca0211cf68)
+      '@htyf-mp/taro-components-rn': 0.7.13(04d88fe72e4666b1477d595ac7c17c71)
+      '@htyf-mp/taro-router-rn': 0.7.13(8dcff8eeb25be2968db1beca0211cf68)
       '@tarojs/shared': 4.3.3
       react: 19.3.1
       react-native: 0.88.2(@babel/core@7.29.7)(@react-native-community/cli@20.2.0(typescript@5.7.3))(@react-native/metro-config@0.88.2(@babel/core@7.29.7))(@types/react@19.3.0)(react@19.3.1)
