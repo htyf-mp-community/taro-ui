@@ -369,8 +369,8 @@ importers:
         specifier: 0.7.13
         version: 0.7.13(04d88fe72e4666b1477d595ac7c17c71)
       '@htyf-mp/taro-plugin-platform':
-        specifier: 0.7.13
-        version: 0.7.13(d13e9236143be4a8409d8f96c2fc73a0)
+        specifier: 0.7.14
+        version: 0.7.14(d13e9236143be4a8409d8f96c2fc73a0)
       '@htyf-mp/taro-rn':
         specifier: 0.7.13
         version: 0.7.13(f54cdf73c1a8ddae88b759ce8ee0948c)
@@ -592,8 +592,8 @@ importers:
         specifier: 19.8.1
         version: 19.8.1
       '@htyf-mp/cli':
-        specifier: 0.7.19
-        version: 0.7.19(e506b38779d54495ba8c9cf64e1a0ceb)
+        specifier: 0.7.20
+        version: 0.7.20(e506b38779d54495ba8c9cf64e1a0ceb)
       '@htyf-mp/stylelint-config-taro-rn':
         specifier: 0.7.13
         version: 0.7.13(@htyf-mp/stylelint-taro-rn@0.7.13(stylelint@16.10.0(typescript@5.7.3)))(stylelint@16.10.0(typescript@5.7.3))
@@ -3420,8 +3420,8 @@ packages:
   '@hapi/topo@5.1.0':
     resolution: {integrity: sha512-foQZKJig7Ob0BMAYBfcJk8d77QtOe7Wo4ox7ff1lQYoNNAb6jwcY1ncdoy2e9wQZzvNy7ODZCYJkK8kzmcAnAg==}
 
-  '@htyf-mp/cli@0.7.19':
-    resolution: {integrity: sha512-YrwRoJOGqbGC9SFAqsKYAvSVLbn5FYWiVQxUMbiJDtjoFrhLZEg3IwS5Dw9VD3PcCqGr0nBJ+mNBg46h059dSg==}
+  '@htyf-mp/cli@0.7.20':
+    resolution: {integrity: sha512-7YWeopRSHX5TYCDoyx21Sggh17jBqkGi6Jm2uMn7GbVVAHfJErMUMXaVxyfrFLKaFQdQynySZMTBIri3ET+nMw==}
     engines: {node: '>=22.13.0', pnpm: '>=9.0.0'}
     hasBin: true
     peerDependencies:
@@ -3460,8 +3460,8 @@ packages:
     resolution: {integrity: sha512-t4Kp90rgtGXuzSz7BJ0Xp2ugUagjS+hNe0ObBR85g+whzRTE6Diyxq8oWbfXt0i81RMLbmqe+HCtTfLTBMkRuA==}
     engines: {node: '>= 18'}
 
-  '@htyf-mp/taro-plugin-platform@0.7.13':
-    resolution: {integrity: sha512-nb8RkgPnqH8h+BnKMMD5vmpUL+PnCmk2s/WQ4MAAnJZjMjZTgmyZTP3zfM4MpDUMesPxt7K06g4yDMFqnIucww==}
+  '@htyf-mp/taro-plugin-platform@0.7.14':
+    resolution: {integrity: sha512-HBKZX6YjQMxNzwHLx1je39jr5SZkDFryzhyGHi+EeP7QiYRigcB7I8JMJV5bItNwNdLNJo5IOy146j3MbzSbYA==}
     engines: {node: '>=22.13.0'}
 
   '@htyf-mp/taro-rn-runner@0.7.13':
@@ -23554,7 +23554,7 @@ snapshots:
     dependencies:
       '@hapi/hoek': 9.3.0
 
-  '@htyf-mp/cli@0.7.19(e506b38779d54495ba8c9cf64e1a0ceb)':
+  '@htyf-mp/cli@0.7.20(e506b38779d54495ba8c9cf64e1a0ceb)':
     dependencies:
       '@babel/core': 7.29.0
       '@babel/plugin-proposal-decorators': 7.29.0(@babel/core@7.29.0)
@@ -23674,9 +23674,9 @@ snapshots:
       css-mediaquery: 0.1.2
       postcss-value-parser: 4.2.0
 
-  '@htyf-mp/taro-plugin-platform@0.7.13(d13e9236143be4a8409d8f96c2fc73a0)':
+  '@htyf-mp/taro-plugin-platform@0.7.14(d13e9236143be4a8409d8f96c2fc73a0)':
     dependencies:
-      '@htyf-mp/cli': 0.7.19(e506b38779d54495ba8c9cf64e1a0ceb)
+      '@htyf-mp/cli': 0.7.20(e506b38779d54495ba8c9cf64e1a0ceb)
       '@inquirer/prompts': 7.8.0(@types/node@18.19.130)
       '@tarojs/helper': 4.3.3(@swc/helpers@0.5.23)
       '@tarojs/service': 4.3.3(@swc/helpers@0.5.23)

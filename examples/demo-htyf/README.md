@@ -19,7 +19,7 @@ pnpm --dir htyf-taro-ui --filter _taro_temp_ --fail-if-no-match install --frozen
 pnpm --dir htyf-taro-ui/examples/demo-htyf build:htyf:mp --platform ios
 ```
 
-示例目录直接打包只更新 `dist_htyf/`。该目录每次只保存一个平台，切换前请备份。检查文件列表可用 `unzip -l dist_htyf/dist.dgz`。独立安装的 npm 0.7.13 仅生成单平台下载地址。发布到 demo 仓库时请使用宿主根目录的双端构建结果。
+平台插件 `0.7.14` 支持 `pnpm build:htyf:mp --platform both`，产物分存于 `dist_htyf_releases/ios/` 和 `dist_htyf_releases/android/`。`dist_htyf/` 保留最近一次结果。发布到 demo 仓库时请使用宿主根目录的双端构建结果。
 
 单独克隆 Taro UI 时，在 Taro UI 仓库根目录执行以下命令。
 
